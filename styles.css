@@ -1,0 +1,62 @@
+/* === General styles (mobile first) === */
+* { box-sizing: border-box; }
+body { margin: 0; font-family: Arial, sans-serif; font-size: 16px; line-height: 1.5; color: rgb(44, 62, 80); background-color: white; }
+h1, h2, h3 { font-family: 'Oswald', sans-serif; }
+h1 { margin: 0; text-shadow: 1px 1px 2px gray; }
+main { max-width: 1100px; margin: 0 auto; padding: 10px; }
+img { max-width: 100%; height: auto; }
+
+/* === Header, navigation and footer === */
+header, footer { text-align: center; padding: 10px; background-color: hsl(210, 50%, 90%); }
+.logo { width: 70px; }
+nav { display: flex; justify-content: center; flex-wrap: wrap; background-color: hsl(210, 50%, 30%); }
+.nav-link { color: white; padding: 10px 15px; text-decoration: none; }
+.active { background-color: tomato; }
+
+/* === Hero, cards and map === */
+#hero { margin: 0; text-align: center; }
+#hero img { width: 100%; height: 220px; object-fit: cover; }
+figcaption { opacity: 0.8; }
+.grid { display: grid; grid-template-columns: 1fr; gap: 15px; }
+.card { border: 1px solid silver; padding: 10px; box-shadow: 2px 2px 6px silver; }
+.card img { width: 100%; height: 180px; object-fit: cover; }
+.map { width: 100%; height: 300px; border: 1px solid silver; }
+aside { border: 2px solid tomato; padding: 10px; margin: 10px 0; }
+.clear { clear: both; }
+main::after { content: ""; display: block; clear: both; }
+.credits { font-size: 14px; border-top: 1px solid silver; }
+
+/* === Tables === */
+table { width: 100%; border-collapse: collapse; }
+th, td { border: 1px solid gray; padding: 6px; text-align: left; }
+thead { background-color: hsl(210, 50%, 30%); color: white; }
+tbody tr:nth-child(even) { background-color: rgb(235, 235, 235); }
+
+/* === Form styles === */
+fieldset { margin-bottom: 10px; border: 1px solid gray; }
+label { display: block; margin-top: 8px; }
+input, select, textarea { padding: 8px; border: 1px solid gray; border-radius: 4px; font: inherit; }
+input:not([type="checkbox"]), select, textarea { width: 100%; }
+input:focus, select:focus, textarea:focus { outline: 2px solid tomato; }
+.btn { background-color: tomato; color: black; border: none; padding: 10px 20px; margin-top: 10px; cursor: pointer; }
+
+/* === Classes added by JavaScript === */
+.error { display: block; color: rgb(180, 0, 0); }
+.invalid { border: 2px solid red; }
+.success { color: green; font-weight: bold; }
+.dark-mode { background-color: rgb(30, 30, 30); color: white; }
+.dark-mode header, .dark-mode footer { background-color: rgb(55, 55, 55); }
+.dark-mode a { color: hsl(210, 80%, 75%); }
+.dark-mode nav a { color: white; }
+
+/* === Tablet === */
+@media (min-width: 600px) {
+  .grid { grid-template-columns: 1fr 1fr; }
+  #hero img { height: 300px; }
+}
+
+/* === Desktop === */
+@media (min-width: 1024px) {
+  aside { float: right; width: 30%; margin-left: 20px; }
+  form { max-width: 700px; }
+}

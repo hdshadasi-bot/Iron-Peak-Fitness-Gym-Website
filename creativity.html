@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Creativity - Iron Peak Fitness</title>
+  <link rel="icon" href="favicon.ico">
+  <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+  <script src="js/script.js" defer></script>
+</head>
+<body>
+  <!-- Header with logo, gym name and tagline -->
+  <header>
+    <img class="logo" src="images/logo.png" alt="Iron Peak Fitness logo">
+    <h1>Iron Peak Fitness</h1>
+    <p>One step higher every day.</p>
+  </header>
+  <!-- Navigation bar -->
+  <nav><a class="nav-link" href="index.html">About Us</a><a class="nav-link" href="register.html">Join Now</a><a class="nav-link active" href="creativity.html">Creativity</a></nav>
+  <main>
+    <!-- Workout of the Day -->
+    <section>
+      <h2>Workout of the Day</h2>
+      <p>Choose your level and click the button. You get 3 random exercises.</p>
+      <img src="images/gym-floor.jpg" alt="Drawing of the gym floor with weights">
+      <label for="level">Level</label>
+      <select id="level"><option>Beginner</option><option>Intermediate</option><option>Advanced</option></select>
+      <button class="btn" type="button" id="workout-btn">Give me a workout</button>
+      <ol id="workout-list"></ol>
+    </section>
+    <!-- Dark mode button -->
+    <section>
+      <h2>Dark mode</h2>
+      <p>Click to switch between the light and dark colors on this page.</p>
+      <button class="btn" type="button" id="dark-btn">Light / Dark</button>
+    </section>
+    <!-- Image credits -->
+    <section class="credits"><h2>Image Credits</h2></section>
+  </main>
+  <!-- Footer and contact -->
+  <footer>
+    <address>223 Frederick Douglass, New York, NY<br>
+      <a href="mailto:info@ironpeak.com">info@ironpeak.com</a> |
+      <a href="tel:+16145550123">(614) 555-0123</a></address>
+    <p>&copy; 2026 Iron Peak Fitness(fictional gym), LLC. </p>
+  </footer>
+</body>
+</html>
